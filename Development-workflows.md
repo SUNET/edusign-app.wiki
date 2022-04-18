@@ -29,6 +29,9 @@ Each component (each page of the wiki) will have 4 main sections:
 3. User stories provided by the environment;
 4. Children of the component.
 
+The description in the first section will include the responsibilities of each of the subcomponents,
+and how they are integrated into the responsibility of the actual component.
+
 Entries in sections 2 and 3 will correspond with development tasks.
 Thus, each of them will correspond to one or more issues in the issue tracker.
 To associate issues with components, we will use labels;
