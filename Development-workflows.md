@@ -1,10 +1,11 @@
 The development of this dashboard for eduSign is structured according to a UX-based approach.
 In this approach, the main objects we consider are components;
 so the development should be governed by the design of the components that will compose the dashboard.
-A component is going to be described by the specification of 2 aspects:
+A component is going to be described by the specification of 3 aspects:
 
 * Visual aspects, given as images and clarifications in words;
-* Behavioural aspects, given as user stories.
+* Behavioural aspects, given as user stories;
+* Child subcomponents.
 
 Components are arranged in a tree: there is a top level component (dashboard) that, 
 visually, is composed of a number of areas, each of which if occupied by a child component,
