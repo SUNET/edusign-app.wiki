@@ -1,26 +1,28 @@
-The development of this dashboard for eduSign is structured according to a UX-based approach.
-In this approach, the main objects we consider are components;
-so the development should be governed by the design of the components that will compose the dashboard.
-A component is going to be described by the specification of 2 aspects:
+We are going to follow a UX based approach for the development of the web dashboard for eduSign.
+In this approach, the main objects we will consider are *components*,
+each of which is going to be specified by the description of 2 kinds of aspects:
 
-* Visual aspects, given as images and clarifications in words;
+* Visual aspects, given as both images and descriptions in words;
 * Behavioural aspects, given as user stories.
 
-Components are arranged in a tree: there is a top level component (dashboard) that, 
+So, we will use this wiki to design the different components that will compose the dashboard,
+and the development process will be governed by these designs, with this wiki as the source of truth.
+
+Components are arranged in a tree: there is a top level component (the dashboard) that, 
 visually, is composed of a number of areas, each of which is occupied by a child component,
 which itself is composed of a number of areas, etc.
 
-There are also components that are common subcomponents of more that one parent component,
-such as buttons, or modal windows. These are described as special children of the main component.
+In addition, there are components that are common subcomponents of more that one parent component,
+such as buttons, or modal windows. These are described as special (reusable) children of the main component.
 
-To achieve these ends, each component will have its own page in this wiki,
+Each component will have its own page in this wiki,
 and the structure of pages in the wiki will correspond to the structure of the tree of components.
 Each component will have a name and a code, also given by the structure of components.
 So the top component (dashboard) will have code "1",
-a component that is one of the children of this top component might have a code "1.3",
-and a grand children of this might have code "1.3.2.1".
+child components of the dashboard will have codes "1.1", "1.2", "1.3",
+and a children of these will have codes "1.1.1", etc.
 
-Each component (each page of the wiki) will thus have 4 main sections:
+Each component (each page of the wiki) will have 4 main sections:
 
 1. General description of the component;
 2. Visual aspects of the component;
@@ -28,7 +30,7 @@ Each component (each page of the wiki) will thus have 4 main sections:
 4. Children of the component.
 
 Entries in sections 2 and 3 will correspond with development tasks.
-Thus, each of them will correspond to an issue in the issue tracker.
+Thus, each of them will correspond to one or more issues in the issue tracker.
 To associate issues with components, we will use labels;
 So, we will have a label "1 - Dashboard", or "1.2.3 - List of personal documents".
 We will also use labels to distinguish bugs from features.
