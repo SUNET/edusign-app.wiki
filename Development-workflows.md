@@ -8,10 +8,10 @@ A component is going to be described by the specification of 3 aspects:
 * Child subcomponents.
 
 Components are arranged in a tree: there is a top level component (dashboard) that, 
-visually, is composed of a number of areas, each of which if occupied by a child component,
+visually, is composed of a number of areas, each of which is occupied by a child component,
 which itself is composed of a number of areas, etc.
 
-There are also components that are common subcomponents of more that one parent,
+There are also components that are common subcomponents of more that one parent component,
 such as buttons, or modal windows. These are described as special children of the main component.
 
 To achieve these ends, each component will have its own page in this wiki,
